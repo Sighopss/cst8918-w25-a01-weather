@@ -1,0 +1,5 @@
+config:
+  weather-app-infrastructure:prefixName: kutt0011v2
+  weather-app-infrastructure:imageTag: v0.3.0
+  weather-app-infrastructure:weatherApiKey:
+    secure: AAABABCdmRwJxN1lI4jv7KP74Fg9L4fvB17OtD6O4an+AJRFBQZ/EduCiT5VzVXiWjsUNlLm+XyiClvvVAk0uQ==

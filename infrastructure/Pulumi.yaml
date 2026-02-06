@@ -1,0 +1,3 @@
+name: weather-app-infrastructure
+runtime: nodejs
+description: Infrastructure for weather app with Redis caching
